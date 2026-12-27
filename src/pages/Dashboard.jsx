@@ -72,9 +72,9 @@ const Dashboard = () => {
   const [revenueData, setRevenuedata] = useState([]);
   const [lowstockData, setLowstockstkdata] = useState([]);
   const [revenutotal, setTotalrevenue] = useState(0);
-  const API_URL = "https://api.sribalajistores.com/product/getDashboardDatas";
+  const API_URL = "https://api.theredletterclub.in/product/getDashboardDatas";
   const Chartapi_URL =
-    "https://api.sribalajistores.com/product/getChartdetails";
+    "https://api.theredletterclub.in/product/getChartdetails";
 
   const calculateTrend = (today, yesterday) => {
     if (!yesterday || yesterday === 0) return 0;

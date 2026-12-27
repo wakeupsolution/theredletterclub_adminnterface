@@ -61,7 +61,7 @@ const ManualAddForm = ({ onSave, onCancel, initialData }) => {
     const fetchCategories = async () => {
         try {
             const res = await axios.post(
-                "https://api.sribalajistores.com/product/allcatedetails",
+                "https://api.theredletterclub.in/product/allcatedetails",
                 {
                     mode_fetchorall: 0,
                     cate_id: 0,
@@ -82,7 +82,7 @@ const ManualAddForm = ({ onSave, onCancel, initialData }) => {
     };
     const fetchUnitlist = async () => {
         try {
-            const res = await axios.post("https://api.sribalajistores.com/product/unitlist");
+            const res = await axios.post("https://api.theredletterclub.in/product/unitlist");
 
             if (res.data.status === 1) {
                 setUnitlist(

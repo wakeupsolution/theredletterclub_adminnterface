@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://api.sribalajistores.com",
+  baseURL: "https://api.theredletterclub.in",
   withCredentials: true,
 });
 
