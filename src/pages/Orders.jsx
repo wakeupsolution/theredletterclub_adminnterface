@@ -147,7 +147,7 @@ export default function Orders() {
     }
 
     const confirmAction = window.confirm(
-      "Are you sure you want to mark this order as Out for Delivery?",
+      "Are you sure you want to mark this order as delivered ?",
     );
     if (!confirmAction) return;
 
