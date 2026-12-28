@@ -49,7 +49,7 @@ export const getAdminOrdersAPI = (page, limit) => {
   });
 };
 export const markcancelAPI  = (orderId) => {
-  return API.post("tuser/markcancelModel", {
+  return API.post("tuser/markcancel", {
     order_id: orderId,
   });
 };
